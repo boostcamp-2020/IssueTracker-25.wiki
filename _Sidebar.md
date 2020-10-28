@@ -8,3 +8,4 @@
   - [1주차 구현 목표](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
   - [`20.10.27_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.27_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [`20.10.28_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [`20.10.28_회의내용](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)

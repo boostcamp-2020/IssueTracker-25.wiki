@@ -3,7 +3,7 @@
 - [팀 규칙](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [일정계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EC%9D%BC%EC%A0%95-%EA%B3%84%ED%9A%8D)
 
-## 🗓️ Week1
+## 📆 Week1
 
   - [1주차 구현 목표](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
   - [`20.10.27_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.27_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)

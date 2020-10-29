@@ -1,0 +1,3 @@
+
+
+![erd_image](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d71a75c5-4cac-463b-8550-f995c837d0af/Copy_of_undefined_%281%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201028%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201028T095500Z&X-Amz-Expires=86400&X-Amz-Signature=02ba40fb977db3b381d6c55d02333ad5254799c365bf9f40c4a30366a00a2946&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Copy_of_undefined_%281%29.png%22)

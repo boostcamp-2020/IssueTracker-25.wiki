@@ -1,8 +1,8 @@
 # Issue Tracker Wiki Of Team 25
 
-## 🏡 배포
+## 💫 배포
 - [HomePage](http://49.50.172.69)
-- [배포 전략](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EB%8F%84%EC%BB%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)을 확인하실 수 있습니다.
+- [도커를 이용한 자동 배포 전략](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EB%8F%84%EC%BB%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)을 확인하실 수 있습니다.
 
 ## 🤝 팀 그라운드 룰
 - [팀 그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)

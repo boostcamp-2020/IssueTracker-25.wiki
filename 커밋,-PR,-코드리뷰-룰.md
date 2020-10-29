@@ -21,8 +21,8 @@
 ## 📌 PR 규칙
 
 - 본인 제외하고 **최소 2명**이 approve해야 merge할 수 있다.
-- **퇴근시간 최대 21시❗️❗️❗️
- === 9시까지만 PR을 보낼 수 있다.
+- **퇴근시간 최대 21시❗️❗️❗️**
+  -> 9시까지만 PR을 보낼 수 있다.
 - merge할 때 **이슈**를 관리한다.
 - 1 issue === 1 pr (to master) ([뱅크샐러드-하루에-1000번-배포하는-조직-되기](https://blog.banksalad.com/tech/become-an-organization-that-deploys-1000-times-a-day/))
 

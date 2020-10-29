@@ -4,6 +4,7 @@
 
 ## 🤝 Rules
 - [팀 그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [커밋 & PR & 코드리뷰 룰](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EC%BB%A4%EB%B0%8B,-PR,-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EB%A3%B0)
 - [코딩 컨벤션 & 네이밍](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-&-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99)
 ## 📆 Week1
 

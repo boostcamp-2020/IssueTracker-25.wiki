@@ -1,7 +1,26 @@
-## IssueTracker 25조 Wiki
+# Issue Tracker Wiki Of Team 25
 
-## 👨‍👩‍👧‍👦 Members
-**[J081_박승환](https://github.com/rolled-potatoes)**  
-**[J114_양예진](https://github.com/yejineee)**  
-**[J148_이수경](https://github.com/LeeSuKyeong)**  
-**[J209_최창희](https://github.com/changheedev)**  
+## 🔥 배포
+- [HomePage](http://49.50.172.69)
+- [배포 전략](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)을 확인하실 수 있습니다.
+
+## 📍 팀 그라운드 룰
+- [팀 그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+
+## 🏃‍♀️ 스프린트
+- **매주 월요일**에 한 주의`스프린트 계획 회의`를 합니다.
+- **매주 금요일**에 `팀 회고`를 통해 더 나은 방향을 찾아갑니다. 
+- **매일 아침** `데일리 스크럼`을 통해 진행 상황을 공유하고, 이슈를 확인합니다.
+- **필요할 때마다** `개발 회의`를 진행합니다.
+
+> 1주차
+- **스프린트 계획 회의**
+    - [1주차 계획 회의](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
+- **데일리 스크럼**
+    - [[화]`20.19.27- 데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.27_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+    - [[수]`20.19.28-데일리 스크럼 ](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+    - [[목]`20.19.29-데일리 스크럼 ](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+- **회의**
+    - [[수]`20.19.28 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
+    - [[목]`20.19.29 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)

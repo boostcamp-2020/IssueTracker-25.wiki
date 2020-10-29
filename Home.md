@@ -1,6 +1,8 @@
 # Issue Tracker Wiki Of Team 25
+> 25조의 위키에 오신 것을 환영합니다 🙌 
+저희 조의 팀 그라운드 룰과 스프린트 과정, 기술 문서를 확인하실 수 있습니다.
 
-## 💫 배포
+## 🔥 배포
 - [HomePage](http://49.50.172.69)
 - [도커를 이용한 자동 배포 전략](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EB%8F%84%EC%BB%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)을 확인하실 수 있습니다.
 

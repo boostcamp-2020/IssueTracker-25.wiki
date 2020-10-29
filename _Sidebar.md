@@ -2,6 +2,7 @@
 
 - [팀 규칙](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [일정계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EC%9D%BC%EC%A0%95-%EA%B3%84%ED%9A%8D)
+- [배포전략](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)
 
 ## 📆 Week1
 

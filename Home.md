@@ -6,6 +6,8 @@
 - [HomePage](http://49.50.172.69)
 - [도커를 이용한 자동 배포 전략](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EB%8F%84%EC%BB%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)을 확인하실 수 있습니다.
 
+## 📖 Document
+- [Husky를 이용한 코드 컨벤션 관리](https://github.com/boostcamp-2020/IssueTracker-25/wiki/Husky%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B4%80%EB%A6%AC)
 ## 💡 Project
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-25/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [ERD](https://github.com/boostcamp-2020/IssueTracker-25/wiki/ERD)

@@ -25,3 +25,6 @@
 **회의**
   - [`20.10.28_회의내용](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
   - [`20.10.29_회의내용](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
+
+## 🗣 피어세션
+- [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)

@@ -13,9 +13,7 @@
 
 ### Git Hooks 를 사용했을 때의 문제점
 
-Git Hooks 를 설정하는 스크립트 공유하는 방식과, 
-
-Git Template 활용하는 방식은 Git Hooks 를 공유하는 방법 중 가장 단순한 접근이지만 작업자는 git clone 후에 반드시 세팅하는 스크립트를 실행하거나 옵션을 지정해주어야 한다. 
+Git Hooks 를 설정하는 스크립트 공유하는 방식과, Git Template 활용하는 방식은 Git Hooks 를 공유하는 방법 중 가장 단순한 접근이지만 작업자는 git clone 후에 반드시 세팅하는 스크립트를 실행하거나 옵션을 지정해주어야 한다. 
 
 만일 실수로 (혹은 고의로) 이 과정을 실행하지 않으면 훅을 적용할 수 없다.
 
@@ -32,7 +30,7 @@ Git Template 활용하는 방식은 Git Hooks 를 공유하는 방법 중 가장
 
     ```
     prettier —write // prettier는 소스 코드가 eslint 규칙에 맞도록 포맷팅을 해준다.
-    eslint —fix     // 소스 코드에 문제가 있는지 검사를 해주고, 사소한 에러는 자동으로 해결해준다. 
+    eslint —fix     // 소스 코드에 문제가 있는지 검사를 해주고, 자동으로 문제를 해결해준다. 
     ```
 
     ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a84c5863-f994-4d8e-82ba-d298323aea41/_2020-10-30__1.17.55.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a84c5863-f994-4d8e-82ba-d298323aea41/_2020-10-30__1.17.55.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201030%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201030T042710Z&X-Amz-Expires=86400&X-Amz-Signature=a09e4719444c161fbe0e334df93b129b0eced72b8896c3f48f282c1328c3b493&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2020-10-30__1.17.55.png%22)

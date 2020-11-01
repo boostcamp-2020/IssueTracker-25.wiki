@@ -12,7 +12,11 @@
 ## 📖 Document
 - [Husky를 이용한 코드 컨벤션 관리](https://github.com/boostcamp-2020/IssueTracker-25/wiki/Husky%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B4%80%EB%A6%AC)
 
-## 📆 Week1
+## ✍️ 회의록
+<details>
+<summary>
+📆 Week1
+</summary>
 
 - [1주차 구현 목표](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
 
@@ -28,6 +32,8 @@
 
 **회고**
   - [1주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+
+</details>
 
 ## 🗣 피어세션
 - [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)

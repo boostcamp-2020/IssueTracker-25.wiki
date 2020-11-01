@@ -13,7 +13,6 @@
     {
         "id": Number,
         "title" : String,
-        "contents" : String,
         "writer" : String,
         "milestoneTitle": String,
         "isClosed" : Boolean,

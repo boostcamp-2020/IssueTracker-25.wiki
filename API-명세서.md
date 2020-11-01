@@ -14,6 +14,7 @@
         "id": Number,
         "title" : String,
         "writer" : String,
+        "writer_id" : Number,
         "milestoneTitle": String,
         "isClosed" : Boolean,
         "closedAt" : datetime or null,

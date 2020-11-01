@@ -17,6 +17,9 @@
 <summary>
 📆 Week1
 </summary>
+<br>
+
+**목표**
 
 - [1주차 구현 목표](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
 

@@ -23,7 +23,7 @@
         "assigneeList" :[
             {
                 "id" : Number,
-                "name" : String
+                "profile_link": 'https://i.pinimg.com/originals/e5/64/d6/e564d613befe30dfcef2d22a4498fc70.png',
             }
         ],
         "labelList":[

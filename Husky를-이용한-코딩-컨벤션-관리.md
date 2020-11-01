@@ -9,7 +9,7 @@
         - pre-push: push 이벤트가 실행되기 전 단계에서 실행된다.
         - 프로젝트에 .git/hooks 디렉토리를 보면 샘플을 볼 수 있다.
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a31483c3-a6bd-491c-b911-ff63e59a45d9/_2020-10-30__1.10.27.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a31483c3-a6bd-491c-b911-ff63e59a45d9/_2020-10-30__1.10.27.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201030%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201030T042728Z&X-Amz-Expires=86400&X-Amz-Signature=127436a012d6122567f57340bf2ccfe831ad1090929e6fa4ccac4f8df30e6988&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2020-10-30__1.10.27.png%22)
+    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a31483c3-a6bd-491c-b911-ff63e59a45d9/_2020-10-30__1.10.27.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a31483c3-a6bd-491c-b911-ff63e59a45d9/_2020-10-30__1.10.27.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201101%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201101T175248Z&X-Amz-Expires=86400&X-Amz-Signature=07c64fa3694c5981f914f1fe2517f50d75aa190acd90b3f5a147cd33f7f45ad7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2020-10-30__1.10.27.png%22)
 
 ### Git Hooks 를 사용했을 때의 문제점
 
@@ -33,7 +33,7 @@ Git Hooks 를 설정하는 스크립트 공유하는 방식과, Git Template 활
     eslint —fix     // 소스 코드에 문제가 있는지 검사를 해주고, 자동으로 문제를 해결해준다. 
     ```
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a84c5863-f994-4d8e-82ba-d298323aea41/_2020-10-30__1.17.55.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a84c5863-f994-4d8e-82ba-d298323aea41/_2020-10-30__1.17.55.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201030%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201030T042710Z&X-Amz-Expires=86400&X-Amz-Signature=a09e4719444c161fbe0e334df93b129b0eced72b8896c3f48f282c1328c3b493&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2020-10-30__1.17.55.png%22)
+    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a84c5863-f994-4d8e-82ba-d298323aea41/_2020-10-30__1.17.55.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a84c5863-f994-4d8e-82ba-d298323aea41/_2020-10-30__1.17.55.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201101%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201101T175314Z&X-Amz-Expires=86400&X-Amz-Signature=770ad120549fcc1f06a75def1677498079175cb4c81dbf9ab580601329e84fac&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2020-10-30__1.17.55.png%22)
 
     - eslint가 검사하는 파일에서 규칙에 어긋난 것이 있다면, husky가 문제점을 알려주고, 커밋은 될 수 없다.
 

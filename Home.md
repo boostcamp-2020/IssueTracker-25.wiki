@@ -35,3 +35,5 @@
 - **회의**
     - [[수]`20.19.28 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
     - [[목]`20.19.29 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
+- **회고**
+    - [1주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)

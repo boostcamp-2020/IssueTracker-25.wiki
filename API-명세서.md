@@ -16,6 +16,7 @@
         "writer" : String,
         "writer_id" : Number,
         "milestoneTitle": String,
+        "milestone_id", String,
         "isClosed" : Boolean,
         "closedAt" : datetime or null,
         "createdAt" : datetime,
@@ -33,7 +34,6 @@
                 "color" : String
             }
         ],
-        "commentLength" : Number
     }
 ]
 

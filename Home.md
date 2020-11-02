@@ -22,18 +22,25 @@
 - **매주 금요일**에 `팀 회고`를 통해 더 나은 방향을 찾아갑니다. 
 - **매일 아침** `데일리 스크럼`을 통해 진행 상황을 공유하고, 이슈를 확인합니다.
 - **필요할 때마다** `개발 회의`를 진행합니다.
-> 일정 계획
+> **데일리 스크럼**
+
+
+
+ | 일    |                                                               월                                                                | 화                                                                                                                              | 수                                                                                                                              |                                                               목                                                                | 금                                                                                                                              |   토   | 회고 |
+| ----- |:-------------------------------------------------------------------------------------------------------------------------------:| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |:-------------------------------------------------------------------------------------------------------------------------------:| ------------------------------------------------------------------------------------------------------------------------------- |:------:|:--------:|
+|       | 26| [27](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.27_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [29](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [30](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.30_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | 31 |   [1주차](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)       |
+| 1 |                                                              [2](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)                                                              | [3]()                                                                                                                           | [4]()                                                                                                                           |                                                              [5]()                                                              | [6]()                                                                                                                           | 7  |          |
+| 8 |                                                              [9]()                                                              | [10]()                                                                                                                          | [11]()                                                                                                                          |                                                             [12]()                                                              |                                                                                                                                 |        |          |
+ 
+> **일정 계획**
 - [일정계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EC%9D%BC%EC%A0%95-%EA%B3%84%ED%9A%8D)
-> 1주차
-- **스프린트 계획 회의**
-    - [1주차 계획 회의](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
-- **데일리 스크럼**
-    - [[화]`20.19.27- 데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.27_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-    - [[수]`20.19.28-데일리 스크럼 ](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-    - [[목]`20.19.29-데일리 스크럼 ](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+> **1주차**
+
+- [1주차 스프린트 계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
 
 - **회의**
     - [[수]`20.19.28 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
     - [[목]`20.19.29 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
-- **회고**
-    - [1주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+
+> **2주차**
+- [2주차 스프린트 계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)

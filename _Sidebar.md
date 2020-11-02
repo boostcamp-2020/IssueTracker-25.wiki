@@ -15,7 +15,7 @@
 ## ✍️ 회의록
 <details>
 <summary>
-📆 Week1
+1️⃣ <strong>Week1</strong>
 </summary>
 <br>
 
@@ -37,6 +37,25 @@
   - [1주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </details>
+<br>
+<details>
+<summary>
+2️⃣ <strong>Week2</strong>
+</summary>
+<br>
 
+**목표**
+
+- [2주차 구현 목표](https://github.com/boostcamp-2020/IssueTracker-25/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
+
+**데일리스크럼**
+  - [`20.11.02_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+
+**회의**
+
+**회고**
+
+</details>
 ## 🗣 피어세션
 - [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)

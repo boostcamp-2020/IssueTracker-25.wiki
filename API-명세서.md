@@ -15,11 +15,8 @@
     "title": String,
     "isClosed": Boolean,
     "closedAt": Datetime or Null,
-    "authorId": Number,
-    "milestoneId": Number,
     "createdAt": Datetime, // 2020-11-04 15:33:33
     "updatedAt": Datetime,
-    "MilestoneId": Number,
     "Author": {
         "id": Number,
         "name": String

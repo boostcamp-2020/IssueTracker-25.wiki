@@ -39,8 +39,8 @@
 - [1주차 스프린트 계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
 
 - **회의**
-    - [[수]`20.19.28 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
-    - [[목]`20.19.29 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
+    - [[수]`20.10.28 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.28_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
+    - [[목]`20.10.29 회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.10.29_%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
 
 > **2주차**
 - [2주차 스프린트 계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)

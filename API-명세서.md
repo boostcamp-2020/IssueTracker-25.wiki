@@ -10,7 +10,8 @@
     "contents": String,
     "isClosed": Boolean,
     "closedAt": Datetime,
-    "authorId": ,
+    "authorId": Number,
+    "isAuthor": Boolean
     "milestoneId": Number,
     "createdAt": Datetime,
     "updatedAt": Datetime,
@@ -48,7 +49,6 @@
         "createdAt": Datetime,
         "updatedAt": Datetime
     },
-    "isAuthor": Boolean
 }
 ```
 ## 📌 issues

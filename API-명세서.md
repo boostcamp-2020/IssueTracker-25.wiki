@@ -4,7 +4,7 @@
 
 | URL | Method | Body | Query | param |
 | --- | ------ | ---- | ----- | ----- |
-| /   | GET    |      |       |       |
+| /   | GET    |      | page:Number |       |
 
 **Return**
 

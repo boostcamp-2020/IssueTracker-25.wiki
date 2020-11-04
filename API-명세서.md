@@ -9,7 +9,12 @@
 **Return**
 
 ```
-[
+{
+pagination: {
+        page: Number,
+        lastPage: Number
+},
+issues: [
   {
     "id": Number,
     "title": String,
@@ -43,7 +48,7 @@
     }
   }
 ]
-
+}
 ```
 
 ## 📌  labels

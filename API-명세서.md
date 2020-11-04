@@ -10,31 +10,39 @@
 
 ```
 [
-    {
+  {
+    "id": Number,
+    "title": String,
+    "isClosed": Boolean,
+    "closedAt": Datetime or Null,
+    "authorId": Number,
+    "milestoneId": Number,
+    "createdAt": Datetime,
+    "updatedAt": Datetime,
+    "MilestoneId": Number,
+    "Author": {
         "id": Number,
-        "title" : String,
-        "writer" : String,
-        "writer_id" : Number,
-        "milestoneTitle": String,
-        "milestone_id", String,
-        "isClosed" : Boolean,
-        "closedAt" : datetime or null,
-        "createdAt" : datetime,
-        "updatedAt" : datetime,
-        "assigneeList" :[
-            {
-                "id" : Number,
-                "profile_link": String,
-            }
-        ],
-        "labelList":[
-            {
-                "id" : Number,
-                "name" : String,
-                "color" : String
-            }
-        ],
+        "name": String
+    },
+    "Labels": [
+        {
+            "id": Number,
+            "name": String,
+            "description": String,
+            "color": String
+        }
+    ],
+    "Assignees": [
+        {
+            "id": Number,
+            "profileLink": String
+        }
+    ],
+    "Milestone": {
+        "id": Number,
+        "title": String
     }
+  }
 ]
 
 ```

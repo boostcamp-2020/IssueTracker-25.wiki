@@ -1,5 +1,56 @@
+## 📌 issues
 
-
+| URL | Method | Body | Query | param |
+| --- | ------ | ---- | ----- | ----- |
+| /   | GET    |      | page:Number |    id   |
+```
+{
+    "id": Number,
+    "title": String,
+    "contents": String,
+    "isClosed": Boolean,
+    "closedAt": Datetime,
+    "authorId": ,
+    "milestoneId": Number,
+    "createdAt": Datetime,
+    "updatedAt": Datetime,
+    "Author": {
+        "id": Number,
+        "name": String,
+        "uid": String,
+        "profileLink": String,
+        "createdAt": Datetime,
+        "updatedAt": Datetime
+    },
+    "Labels": [
+        {
+            "id": Number,
+            "name": String,
+            "description": String,
+            "color": String
+        }
+    ],
+    "Assignees": [
+        {
+            "id": Number,
+            "name": String,
+            "uid": String,
+            "profileLink": String,
+            "createdAt": Datetime,
+            "updatedAt": Datetime
+        }
+    ],
+    "Milestone": {
+        "id": Number,
+        "title": String,
+        "description": String,
+        "endDate": Datetime,
+        "createdAt": Datetime,
+        "updatedAt": Datetime
+    },
+    "isAuthor": Boolean
+}
+```
 ## 📌 issues
 
 | URL | Method | Body | Query | param |

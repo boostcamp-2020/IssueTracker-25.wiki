@@ -17,7 +17,7 @@
     "closedAt": Datetime or Null,
     "authorId": Number,
     "milestoneId": Number,
-    "createdAt": Datetime,
+    "createdAt": Datetime, // 2020-11-04 15:33:33
     "updatedAt": Datetime,
     "MilestoneId": Number,
     "Author": {

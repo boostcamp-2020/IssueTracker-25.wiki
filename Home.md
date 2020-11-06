@@ -44,3 +44,5 @@
 
 > **2주차**
 - [2주차 스프린트 계획](https://github.com/boostcamp-2020/IssueTracker-25/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
+- **회의**
+   - [`20.11.03_회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.03-%ED%9A%8C%EC%9D%98%EB%A1%9D)

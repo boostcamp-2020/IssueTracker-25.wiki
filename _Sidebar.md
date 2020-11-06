@@ -59,6 +59,7 @@
  - [`20.11.03_회의록](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.03-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 **회고**
+ - [2주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 
 </details>
 

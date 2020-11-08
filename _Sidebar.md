@@ -11,6 +11,7 @@
 
 ## 📖 Document
 - [Husky를 이용한 코드 컨벤션 관리](https://github.com/boostcamp-2020/IssueTracker-25/wiki/Husky%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B4%80%EB%A6%AC)
+- [Github OAuth 인증 구현하기](https://github.com/boostcamp-2020/IssueTracker-25/wiki/Authorization-Code-Grant-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-Github-OAuth--%EC%9D%B8%EC%A6%9D-%EA%B5%AC%ED%98%84)
 
 ## ✍️ 회의록
 <details>

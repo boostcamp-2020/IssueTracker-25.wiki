@@ -9,7 +9,7 @@
 ## 📖 Document
 - [Husky를 이용한 코드 컨벤션 관리](https://github.com/boostcamp-2020/IssueTracker-25/wiki/Husky%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B4%80%EB%A6%AC)
 - [Github OAuth 인증 구현하기](https://github.com/boostcamp-2020/IssueTracker-25/wiki/Authorization-Code-Grant-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-Github-OAuth--%EC%9D%B8%EC%A6%9D-%EA%B5%AC%ED%98%84)
-
+- [React 프로젝트 배포 삽질기...](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B0%ED%8F%AC-%EC%82%BD%EC%A7%88%EA%B8%B0...)
 ## 💡 Project
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-25/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [ERD](https://github.com/boostcamp-2020/IssueTracker-25/wiki/ERD)

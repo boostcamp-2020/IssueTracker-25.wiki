@@ -38,7 +38,6 @@
   - [1주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </details>
-<br>
 <details>
 <summary>
 2️⃣ <strong>Week2</strong>
@@ -61,6 +60,30 @@
 
 **회고**
  - [2주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+
+</details>
+
+<details>
+<summary>
+2️⃣ <strong>Week3</strong>
+</summary>
+<br>
+
+**목표**
+
+- [3주차 구현 목표]()
+
+**데일리스크럼**
+ - `20.11.10_데일리스크럼
+ - `20.11.11_데일리스크럼
+ - `20.11.12_데일리스크럼
+ - `20.11.13_데일리스크럼
+
+**회의**
+ - [`20.11.09_스프린트_계획_회의]()
+
+**회고**
+ - 3주차 회고
 
 </details>
 

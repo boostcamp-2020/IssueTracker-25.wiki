@@ -8,6 +8,7 @@
 - [팀 그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [커밋 & PR & 코드리뷰 규칙](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EC%BB%A4%EB%B0%8B,-PR,-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EB%A3%B0)
 - [코딩 컨벤션 & 네이밍 규칙](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-&-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99)
+- [프론트엔드 프로젝트 구조 개편](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 
 ## 📖 Document
 - [Husky를 이용한 코드 컨벤션 관리](https://github.com/boostcamp-2020/IssueTracker-25/wiki/Husky%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B4%80%EB%A6%AC)

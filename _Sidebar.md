@@ -76,6 +76,7 @@
 **목표**
 
 - [3주차 구현 목표](https://github.com/boostcamp-2020/IssueTracker-25/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C)
+- [3주차 데모 체크포인트](https://github.com/boostcamp-2020/IssueTracker-25/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EC%B2%B4%ED%81%AC%ED%8F%AC%EC%9D%B8%ED%8A%B8)
 
 **데일리스크럼**
  - [`20.11.09_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.09_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)

@@ -89,7 +89,7 @@
  - [`20.11.09_스프린트_계획_회의](https://github.com/boostcamp-2020/IssueTracker-25/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 
 **회고**
- - 3주차 회고
+ - [3주차 회고](https://github.com/boostcamp-2020/IssueTracker-25/wiki/3주차-회고)
 
 </details>
 

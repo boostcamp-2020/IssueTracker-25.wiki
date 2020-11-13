@@ -83,7 +83,7 @@
  - [`20.11.10_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.10_%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
  - [`20.11.11_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.11-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
  - [`20.11.12_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.12_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
- - `20.11.13_데일리스크럼
+ - [`20.11.13_데일리스크럼](https://github.com/boostcamp-2020/IssueTracker-25/wiki/%6020.11.13-데일리스크럼)
 
 **회의**
  - [`20.11.09_스프린트_계획_회의](https://github.com/boostcamp-2020/IssueTracker-25/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
